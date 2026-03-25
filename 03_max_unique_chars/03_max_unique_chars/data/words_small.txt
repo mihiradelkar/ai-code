@@ -1,0 +1,10 @@
+hello
+world
+fox
+jump
+crazy
+byte
+glyph
+vim
+stew
+quiz
